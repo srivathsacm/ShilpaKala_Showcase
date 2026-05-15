@@ -1,0 +1,9 @@
+{
+  "name": "Shilpa-Kala Showcase",
+  "description": "A digital gallery for traditional stone and wood carvers to showcase their portfolios, work-in-progress timelines, and connect with global buyers.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
